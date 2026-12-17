@@ -1,0 +1,1 @@
+# C-program-to-the-use-of-pointers-and-parameters-and-implementation-of-dynamic-memory-allocation
